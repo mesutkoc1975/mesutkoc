@@ -2,9 +2,67 @@
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
-  <title>Sitem</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mesut Koç</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background: #f4f5f7;
+      color: #1f2328;
+      padding: 2rem 1rem;
+    }
+    main { max-width: 640px; margin: 0 auto; }
+    header, section {
+      background: #fff;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+    }
+    header { text-align: center; }
+    h2 { font-size: 1.15rem; margin-bottom: .5rem; }
+    ul { padding-left: 1.25rem; }
+    a { color: #0969da; overflow-wrap: anywhere; }
+    footer { text-align: center; font-size: .85rem; color: #656d76; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0d1117; color: #e6edf3; }
+      header, section { background: #161b22; }
+      a { color: #58a6ff; }
+      footer { color: #8b949e; }
+    }
+  </style>
 </head>
 <body>
-  <h1>Merhaba dünya!</h1>
+  <main>
+    <header>
+      <h1>Mesut Koç</h1>
+      <p>Mesleğiniz veya kısa unvanınız · Şehir</p>
+      <p>Geniş bilgi için: <a href="https://www.mesutkoc.com">www.mesutkoc.com</a></p>
+    </header>
+
+    <section>
+      <h2>Hakkımda</h2>
+      <p>Kendinizi iki üç cümleyle tanıtın: ne yapıyorsunuz, nelerle ilgileniyorsunuz?</p>
+    </section>
+
+    <section>
+      <h2>Yetenekler</h2>
+      <ul>
+        <li>Birinci yetenek</li>
+        <li>İkinci yetenek</li>
+        <li>Üçüncü yetenek</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>İletişim</h2>
+      <p>E-posta: <a href="mailto:ornek@eposta.com">ornek@eposta.com</a></p>
+      <p>GitHub: <a href="https://github.com/kullaniciadi">github.com/kullaniciadi</a></p>
+    </section>
+
+    <footer>© 2026 Mesut Koç</footer>
+  </main>
 </body>
 </html>
